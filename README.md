@@ -1,136 +1,132 @@
-<h1 align="center">Hi 👋, I'm Sourabh Yogi</h1>
-<h3 align="center">Senior DevOps & Platform Engineer | AWS | Azure | Kubernetes | DevSecOps | Terraform | AI Automation</h3>
-
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
-<!-- ⚠️ This banner image is currently broken (404) — the file isn't found at this path in your SORABH13/SORABH13 repo. Upload banner-3.png there, or update the path below to wherever it actually lives, then remove this comment. -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SORABH13/SORABH13/main/banner-3.png" width="100%">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1a1a2e&height=200&section=header&text=Sourabh%20Yogi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Senior%20DevOps%20%26%20Platform%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+
+<a href="https://www.linkedin.com/in/sourabh-yogi/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform;DevSecOps+%7C+CI%2FCD+%7C+Platform+Engineering;Building+AI-driven+Infrastructure+Automation" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=SORABH13&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Open%20to-Remote%20%7C%20Europe%20%7C%20UK-success" alt="Open to work"/>
+<img src="https://img.shields.io/badge/Experience-8%2B%20Years-blue" alt="Experience"/>
+<a href="https://www.linkedin.com/in/sourabh-yogi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sorabh.yogi06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+
 </div>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=SORABH13&label=Profile%20Views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/badge/Open%20to-Remote%20%7C%20Europe%20%7C%20UK-success" />
-<img src="https://img.shields.io/badge/Experience-8%2B%20Years-blue" />
-</p>
-
----
+<br/>
 
 ## 🚀 About Me
 
-I'm a **Senior DevOps & Platform Engineer** with **8+ years of experience** designing, automating, and securing cloud infrastructure across AWS and Azure.
+I'm a **Senior DevOps & Platform Engineer** with **8+ years of experience** designing, automating, and securing cloud infrastructure across **AWS** and **Azure**.
 
 I specialize in building highly available Kubernetes platforms, Infrastructure as Code, CI/CD automation, cloud security, and AI-powered DevOps solutions that help engineering teams deploy faster and more securely.
 
-Currently building an **AI-driven Platform Engineering solution** that enables one-click infrastructure provisioning, automated CI/CD, security scanning, and cloud deployments.
+- 🔭 Currently building an **AI-driven Platform Engineering solution** for one-click infrastructure provisioning, automated CI/CD, security scanning, and cloud deployments.
+- 🌱 Actively looking for **Senior DevOps / Platform Engineer / Cloud Engineer / SRE** roles across **Europe, UK, New Zealand**, and remote-first companies.
+- 💬 Ask me about **AWS, Azure, Kubernetes, Terraform, DevSecOps, or Platform Engineering**.
 
-Actively looking for **Senior DevOps / Platform Engineer / Cloud Engineer / SRE** opportunities across **Europe, UK, New Zealand, and remote-first companies**.
-
----
+<br/>
 
 ## 🏆 Certifications
 
-- ✅ Certified Kubernetes Administrator (CKA)
-- ✅ Certified Kubernetes Security Specialist (CKS)
-- ✅ Microsoft Certified: Azure Administrator Associate (AZ-104)
-- ✅ GitHub Copilot Certification
+| Certification | Issuer |
+|---|---|
+| ✅ Certified Kubernetes Administrator (CKA) | Cloud Native Computing Foundation |
+| ✅ Certified Kubernetes Security Specialist (CKS) | Cloud Native Computing Foundation |
+| ✅ Azure Administrator Associate (AZ-104) | Microsoft |
+| ✅ GitHub Copilot Certification | GitHub |
 
----
+<br/>
 
 ## ☁️ Cloud & DevOps Expertise
 
+<div align="center">
+
 **Cloud**
-Amazon Web Services (AWS) • Microsoft Azure
+<br/>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 **Containers & Orchestration**
-Kubernetes • Helm • Docker • OpenShift
+<br/>
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
 
 **Infrastructure as Code**
-Terraform • Terragrunt • CloudFormation
+<br/>
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 **CI/CD**
-GitHub Actions • Azure DevOps • Jenkins • CodePipeline • CodeBuild
+<br/>
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
-**DevSecOps**
-Trivy • SonarQube • Snyk • OWASP • IAM • Secrets Management
-
-**Monitoring & Observability**
-Prometheus • Grafana • CloudWatch • Dynatrace
+**DevSecOps & Monitoring**
+<br/>
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 **Languages**
-Python • Bash • YAML • Terraform (HCL)
+<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
-**Networking**
-VPC • Load Balancers • Route53 • DNS • Cloudflare • Nginx
+</div>
 
----
+<br/>
 
 ## 💼 What I Do
 
-- ✔ Build production Kubernetes platforms
-- ✔ Automate cloud infrastructure
-- ✔ Design secure CI/CD pipelines
-- ✔ Implement DevSecOps
-- ✔ Build platform engineering solutions
-- ✔ Optimize cloud costs
-- ✔ Improve deployment reliability
-- ✔ Infrastructure automation using Terraform
-- ✔ AI-powered DevOps automation
+- ✔ Build production-grade Kubernetes platforms
+- ✔ Automate cloud infrastructure end-to-end
+- ✔ Design secure, scalable CI/CD pipelines
+- ✔ Implement DevSecOps across the delivery lifecycle
+- ✔ Build internal platform engineering tools
+- ✔ Optimize cloud costs and reliability
+- ✔ Drive infrastructure automation with Terraform
+- ✔ Apply AI to accelerate DevOps workflows
 
----
+<br/>
 
 ## 🚀 Featured Projects
 
-### 🤖 [AI Platform Engineering Dashboard](https://github.com/SORABH13/REPO_NAME_HERE)
-An AI-powered platform capable of:
-- One-click deployments
-- Repository scanning
-- Auto-generating Dockerfiles
-- Auto-generating CI/CD pipelines
-- Kubernetes deployments
-- Infrastructure provisioning
-- Security scanning
-- Cost optimization
-- Multi-cloud support
+- ☁️ **[Universal AWS Deployment](https://github.com/SORABH13/universal-aws-deployment)** — Multi-cloud infrastructure & app deployment on AWS with Terraform and CI/CD across GitHub Actions, GitLab, Azure DevOps, and AWS CodePipeline.
+- 🔐 **[Secure 3-Tier Node Application](https://github.com/SORABH13/secure-3-tier-Node-application)** — A hardened 3-tier Node.js application with infrastructure defined and secured as code.
+- 🔁 **[All GitHub Repository Updater](https://github.com/SORABH13/All-GitHub-Repository-Updater)** — Shell-based automation that bulk-updates a file across multiple GitHub repositories via clone, commit, and push.
 
-### ☁️ [Universal Infrastructure Platform](https://github.com/SORABH13/REPO_NAME_HERE)
-Terraform-based reusable cloud platform supporting:
-- AWS • Azure • Kubernetes • ECS • EKS
-- IAM • Networking • Monitoring
+> 🚧 Also currently building an **AI-driven Platform Engineering Dashboard** for one-click infra provisioning and automated CI/CD — repo coming soon.
 
-### 🔐 [DevSecOps Automation](https://github.com/SORABH13/REPO_NAME_HERE)
-Automated security platform integrating:
-- SonarQube • Trivy • Secret Scanning
-- Image Scanning • Infrastructure Security
-
-> Replace `REPO_NAME_HERE` with your actual repo names, or pin these three via GitHub's "Customize your pins" so they appear as cards further down your profile too.
-
----
+<br/>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SORABH13&show_icons=true&theme=github_dark"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SORABH13&layout=compact&theme=github_dark"/>
+<img src="https://streak-stats.demolab.com/?user=SORABH13&theme=github-dark&hide_border=true"/>
 </p>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=SORABH13&theme=github-dark"/>
-</p>
-
----
+<br/>
 
 ## 🌍 Connect With Me
 
-📧 **Email:** [sorabh.yogi06@gmail.com](mailto:sorabh.yogi06@gmail.com)
-💼 **LinkedIn:** [linkedin.com/in/sourabh-yogi](https://www.linkedin.com/in/sourabh-yogi/)
+<div align="center">
 
----
+<a href="https://www.linkedin.com/in/sourabh-yogi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sorabh.yogi06@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-## 💬 Ask Me About
+</div>
 
-AWS • Azure • Kubernetes • OpenShift • Terraform • Platform Engineering • DevSecOps • GitHub Actions • Azure DevOps • Docker • CI/CD • Cloud Security • AI Automation
+<br/>
 
----
+<p align="center">⭐ If you find my work useful, consider starring my repositories!</p>
 
-<p align="center">⭐ If you like my work, consider giving a star to my repositories!</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1a1a2e&height=100&section=footer" width="100%"/>
