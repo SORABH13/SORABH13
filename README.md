@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sourabh Yogi - Senior DevOps &amp; Platform Engineer" width="100%"/>
+<img src="assets/banner.svg" alt="Sourabh Yogi - Lead DevOps &amp; Platform Engineer, AI-Driven Infrastructure Automation" width="100%"/>
 
 <a href="https://www.linkedin.com/in/sourabh-yogi/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform;DevSecOps+%7C+CI%2FCD+%7C+Platform+Engineering;Building+AI-driven+Infrastructure+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Lead+DevOps+%7C+Platform+Engineering;AI+Agents+%7C+LLM-Powered+Automation;AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,13 +20,14 @@
 
 ## 🚀 About Me
 
-I'm a **Senior DevOps & Platform Engineer** with **8+ years of experience** designing, automating, and securing cloud infrastructure across **AWS** and **Azure**.
+I'm a **Lead DevOps & Platform Engineer** with **8+ years of experience** designing, automating, and securing cloud infrastructure across **AWS** and **Azure**, and leading platform initiatives end-to-end.
 
-I specialize in building highly available Kubernetes platforms, Infrastructure as Code, CI/CD automation, cloud security, and AI-powered DevOps solutions that help engineering teams deploy faster and more securely.
+I specialize in building highly available Kubernetes platforms, Infrastructure as Code, CI/CD automation, cloud security, and **AI-powered DevOps solutions** — using LLMs and AI agents to automate infrastructure decisions, not just scripts.
 
-- 🔭 Currently building an **AI-driven Platform Engineering solution** for one-click infrastructure provisioning, automated CI/CD, security scanning, and cloud deployments.
-- 🌱 Actively looking for **Senior DevOps / Platform Engineer / Cloud Engineer / SRE** roles across **Europe, UK, New Zealand**, and remote-first companies.
-- 💬 Ask me about **AWS, Azure, Kubernetes, Terraform, DevSecOps, or Platform Engineering**.
+- 🔭 Currently leading an **AI-driven Platform Engineering solution** that uses AI agents for one-click infrastructure provisioning, auto-generated CI/CD pipelines, automated security scanning, and cloud deployments.
+- 🤖 Building **LLM-powered automation** — repo scanning, Dockerfile/CI-CD generation, and infrastructure-as-code assistants that cut manual platform work.
+- 🌱 Actively looking for **Lead / Senior DevOps / Platform Engineer / Cloud Engineer / SRE** roles across **Europe, UK, New Zealand**, and remote-first companies.
+- 💬 Ask me about **AWS, Azure, Kubernetes, Terraform, DevSecOps, Platform Engineering, or AI-powered infrastructure automation**.
 
 <br/>
 
@@ -80,20 +81,29 @@ I specialize in building highly available Kubernetes platforms, Infrastructure a
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
+**AI & Automation**
+<br/>
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-6E56CF?style=for-the-badge&logo=robotframework&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-00A67E?style=for-the-badge&logo=openai&logoColor=white)
+
 </div>
 
 <br/>
 
 ## 💼 What I Do
 
-- ✔ Build production-grade Kubernetes platforms
+- ✔ Lead the design and delivery of production-grade Kubernetes platforms
 - ✔ Automate cloud infrastructure end-to-end
 - ✔ Design secure, scalable CI/CD pipelines
 - ✔ Implement DevSecOps across the delivery lifecycle
 - ✔ Build internal platform engineering tools
 - ✔ Optimize cloud costs and reliability
 - ✔ Drive infrastructure automation with Terraform
-- ✔ Apply AI to accelerate DevOps workflows
+- ✔ Design AI agents and LLM-powered automation for DevOps workflows
+- ✔ Mentor engineers and set technical direction for platform initiatives
 
 <br/>
 
