@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:1a1a2e&amp;height=200&amp;section=header&amp;text=Sourabh%20Yogi&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Senior%20DevOps%20%26%20Platform%20Engineer&amp;descAlignY=58&amp;descSize=20&amp;animation=fadeIn" width="100%"/>
+<img src="assets/banner.svg" alt="Sourabh Yogi - Senior DevOps &amp; Platform Engineer" width="100%"/>
 
 <a href="https://www.linkedin.com/in/sourabh-yogi/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform;DevSecOps+%7C+CI%2FCD+%7C+Platform+Engineering;Building+AI-driven+Infrastructure+Automation" alt="Typing SVG" />
@@ -127,5 +127,3 @@ I specialize in building highly available Kubernetes platforms, Infrastructure a
 <br/>
 
 <p align="center">⭐ If you find my work useful, consider starring my repositories!</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:1a1a2e&amp;height=100&amp;section=footer" width="100%"/>

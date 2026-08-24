@@ -1,0 +1,13 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sourabh Yogi - Senior DevOps and Platform Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e75b6"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <path d="M0,190 C200,150 350,225 600,190 C850,155 1000,225 1200,190 L1200,220 L0,220 Z" fill="#ffffff" fill-opacity="0.08"/>
+  <path d="M0,205 C220,170 380,235 620,205 C860,175 1020,235 1200,205 L1200,220 L0,220 Z" fill="#ffffff" fill-opacity="0.12"/>
+  <text x="600" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Sourabh Yogi</text>
+  <text x="600" y="140" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#d7e9f7">Senior DevOps &amp; Platform Engineer | AWS | Azure | Kubernetes | Terraform | DevSecOps</text>
+</svg>
