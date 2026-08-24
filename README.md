@@ -1,6 +1,9 @@
 <h1 align="center">Hi 👋, I'm Sourabh Yogi</h1>
 <h3 align="center">Senior DevOps & Platform Engineer | AWS | Azure | Kubernetes | DevSecOps | Terraform | AI Automation</h3>
 
+<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+
+<!-- ⚠️ This banner image is currently broken (404) — the file isn't found at this path in your SORABH13/SORABH13 repo. Upload banner-3.png there, or update the path below to wherever it actually lives, then remove this comment. -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/SORABH13/SORABH13/main/banner-3.png" width="100%">
 </div>
@@ -112,7 +115,7 @@ Automated security platform integrating:
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=SORABH13&theme=github-dark"/>
+<img src="https://streak-stats.demolab.com/?user=SORABH13&theme=github-dark"/>
 </p>
 
 ---
