@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1a1a2e&height=200&section=header&text=Sourabh%20Yogi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Senior%20DevOps%20%26%20Platform%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:1a1a2e&amp;height=200&amp;section=header&amp;text=Sourabh%20Yogi&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Senior%20DevOps%20%26%20Platform%20Engineer&amp;descAlignY=58&amp;descSize=20&amp;animation=fadeIn" width="100%"/>
 
 <a href="https://www.linkedin.com/in/sourabh-yogi/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform;DevSecOps+%7C+CI%2FCD+%7C+Platform+Engineering;Building+AI-driven+Infrastructure+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AWS+%7C+Azure+%7C+Kubernetes+%7C+Terraform;DevSecOps+%7C+CI%2FCD+%7C+Platform+Engineering;Building+AI-driven+Infrastructure+Automation" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=SORABH13&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=SORABH13&amp;label=Profile%20Views&amp;color=0e75b6&amp;style=flat" alt="Profile views"/>
 <img src="https://img.shields.io/badge/Open%20to-Remote%20%7C%20Europe%20%7C%20UK-success" alt="Open to work"/>
 <img src="https://img.shields.io/badge/Experience-8%2B%20Years-blue" alt="Experience"/>
-<a href="https://www.linkedin.com/in/sourabh-yogi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:sorabh.yogi06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/sourabh-yogi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sorabh.yogi06@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?logo=gmail&amp;logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -35,7 +35,6 @@ I specialize in building highly available Kubernetes platforms, Infrastructure a
 | Certification | Issuer |
 |---|---|
 | ✅ Certified Kubernetes Administrator (CKA) | Cloud Native Computing Foundation |
-| ✅ Certified Kubernetes Security Specialist (CKS) | Cloud Native Computing Foundation |
 | ✅ Azure Administrator Associate (AZ-104) | Microsoft |
 | ✅ GitHub Copilot Certification | GitHub |
 
@@ -111,7 +110,7 @@ I specialize in building highly available Kubernetes platforms, Infrastructure a
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=SORABH13&theme=github-dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=SORABH13&amp;theme=github-dark&amp;hide_border=true"/>
 </p>
 
 <br/>
@@ -120,8 +119,8 @@ I specialize in building highly available Kubernetes platforms, Infrastructure a
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sourabh-yogi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sorabh.yogi06@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/sourabh-yogi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+<a href="mailto:sorabh.yogi06@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
 
 </div>
 
@@ -129,4 +128,4 @@ I specialize in building highly available Kubernetes platforms, Infrastructure a
 
 <p align="center">⭐ If you find my work useful, consider starring my repositories!</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1a1a2e&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:1a1a2e&amp;height=100&amp;section=footer" width="100%"/>
